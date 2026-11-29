@@ -28,6 +28,10 @@ body {
     background-position: center;
     min-height: 100vh;
     position: relative;
+    font-family: 'OMORI_GAME';
+    font-style: 'sans-serif';
+    font-weight: normal;
+    src: url('OMORI_GAME.TTF');
   }
 
 
@@ -89,4 +93,12 @@ a:visited,
 a:hover,
 a:active {
     color:#000000
+}
+
+.text-box {
+  text-align: right;
+  max-width: 200px;
+  margin-left: auto;
+  background-color: #000000;
+  border: 2px solid #FFFFFF;
 }

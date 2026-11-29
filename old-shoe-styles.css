@@ -20,7 +20,7 @@ body {
     padding: 0;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   body {
     background-size: contain;
   }
@@ -97,6 +97,14 @@ body {
   .dialogue-box {
     font-size: 22px;
   }
+}
+
+.text-box {
+  text-align: right;
+  max-width: 200px;
+  margin-left: auto;
+  background-color: #000000;
+  border: 2px solid #FFFFFF;
 }
 
 a { 

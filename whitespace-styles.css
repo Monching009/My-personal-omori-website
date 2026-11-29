@@ -4,6 +4,14 @@
     src: url('OMORI_GAME.TTF');
 }
 
+.text-box {
+  text-align: right;
+  max-width: 300px;
+  margin-left: auto;
+  background-color: #000000;
+  border: 2px solid #FFFFFF;
+}
+
 html, body {
      background-image: url('Background.png');
     background-repeat: no-repeat;
@@ -30,6 +38,10 @@ html, body {
     background-position: center;
     min-height: 100vh; 
     position: relative;
+     font-family: 'OMORI_GAME';
+    font-style: 'sans-serif';
+    font-weight: normal;
+    src: url('OMORI_GAME.TTF');
   }
 
   h1 {
@@ -55,6 +67,14 @@ html, body {
   .dialogue-box {
     font-size: 22px;
   }
+
+  .text-box {
+  text-align: right;
+  max-width: 200px;
+  margin-left: auto;
+  background-color: #000000;
+  border: 2px solid #FFFFFF;
+}
 }
 
 .dialogue-box{ 
