@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'OMORI_GAME';
-    font-style: 'sans-serif';
+    font-style:normal;
     font-weight: normal;
     src: url('OMORI_GAME.TTF');
 }
@@ -27,6 +27,53 @@ body {
   margin-left: auto;
   background-color: #000000;
   border: 2px solid #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  @font-face {
+    font-family: 'OMORI_GAME';
+    font-style:normal;
+    font-weight: normal;
+    src: url('OMORI_GAME.TTF');
+
+  body {
+    font-size: 16px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    position: relative;
+  }
+
+
+  h1 {
+    font-size: 18px;
+  }
+
+
+  h2 {
+    font-size: 16px;
+  }
+
+
+  h3 {
+    font-size: 14px;
+  }
+
+
+  h4 {
+    font-size: 12px;
+  }
+
+
+  p {
+    font-size: 10px;
+  }
+
+
+  .dialogue-box {
+    font-size: 22px;
+  }
 }
 
 a { 
@@ -73,4 +120,5 @@ a:active {
 
 a {
   display: inline-block; 
+}
 }

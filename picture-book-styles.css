@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'OMORI_GAME';
-    font-style: 'sans-serif';
+    font-style:normal;
     font-weight: normal;
     src: url('OMORI_GAME.TTF');
 }
@@ -78,7 +78,12 @@ div.scroll-container img {
 
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
+  @font-face {
+    font-family: 'OMORI_GAME';
+    font-style:normal;
+    font-weight: normal;
+    src: url('OMORI_GAME.TTF');
   body {
     font-size: 16px;
     background-repeat: no-repeat;
@@ -123,4 +128,5 @@ li{
    list-style: none;
    padding: 0; 
   margin: 0;
+}
 }
