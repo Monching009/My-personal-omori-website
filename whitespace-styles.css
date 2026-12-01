@@ -43,6 +43,7 @@ html, body {
     background-repeat: no-repeat;
     background-size: cover; 
     background-color: #FFFFFF;
+    color:#FFFFFF;
     background-position: center;
     min-height: 100vh; 
     position: relative;

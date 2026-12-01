@@ -20,7 +20,13 @@ body {
     padding: 0;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
+  @font-face {
+    font-family: 'OMORI_GAME';
+    font-style:normal;
+    font-weight: normal;
+    src: url('OMORI_GAME.TTF');
+  }
   body {
     font-size: 16px;
     background-repeat: no-repeat;
@@ -107,4 +113,5 @@ a:active {
   margin-left: auto;
   background-color: #000000;
   border: 2px solid #FFFFFF;
+}
 }
