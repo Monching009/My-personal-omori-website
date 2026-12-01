@@ -17,6 +17,7 @@ html, body {
     background-repeat: no-repeat;
     background-size: cover; 
     background-position: center;
+    background-color: #FFFFFF;
     min-height: 100vh; 
     position: relative;
     font-family: 'OMORI_GAME';
@@ -35,6 +36,7 @@ html, body {
     font-size: 16px;
     background-repeat: no-repeat;
     background-size: cover; 
+    background-color: #FFFFFF;
     background-position: center;
     min-height: 100vh; 
     position: relative;
